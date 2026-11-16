@@ -1,0 +1,23 @@
+# Phantom Blade Zero - Archipelago player options (modèle v0.5.1)
+name: nameArchipelago
+game: Phantom Blade Zero
+requires:
+  version: 0.5.0
+
+Phantom Blade Zero:
+  progression_balancing: 50
+  accessibility: full
+
+  # Objectif : defeat_final_boss (Zuo Shang, forme dragon) | any_ending | ending_zhaozhao (ACH_013) | ending_damengzhongxuxing (ACH_027)
+  goal: defeat_final_boss
+
+  # Catégories de checks (true = activé)
+  include_equipment: true        # TOUTES les armes, armes phantom, accessoires, fioles + fragments (~142)
+  include_treasures: true        # objets précieux                          (~19)
+  include_amber_blackstone: true # ambre Sha-Chi et pierre noire            (~56)
+  include_quest_items: true      # clés et objets de quête                  (~68)
+  include_reforge: true          # talismans de reforge                     (~54)
+  include_achievements: false    # 65 succès du jeu                         (65)
+  include_bosses: true           # 75 boss vaincus (détection confirmée en jeu)  (75)
+  include_readings: false        # livres, lettres, notes                   (~196, don peu fiable)
+  include_materials: false       # matériaux d'artisanat                    (~754)
